@@ -36,10 +36,14 @@ Create one shared solution draft that connects business context, requirements, e
 
 1. Ask each role to summarize its artifact in two minutes.
 2. Open the production artifacts under:
-   `.copilot-tracking/research/`, `.copilot-tracking/prd-sessions/`,
+   `.copilot-tracking/research/`, `.copilot-tracking/brd-sessions/`,
+   `.copilot-tracking/prd-sessions/`,
    `.copilot-tracking/dt/`, `.copilot-tracking/plans/`,
    `.copilot-tracking/architecture/`, `.copilot-tracking/details/`, and
-   `.copilot-tracking/github-issues/`.
+   `.copilot-tracking/github-issues/`. For the multi-team format, also review
+   `.copilot-tracking/teams/`, `.copilot-tracking/contracts/`,
+   `.copilot-tracking/outcomes/`, and `.copilot-tracking/security/`. Include
+   approved architecture decisions from `docs/planning/adrs/` when available.
 3. Compare terminology across the files and resolve contradictions.
 4. Use the SME context pack as the source of truth for domain terms and business rules.
 5. Confirm that each user story identifies a user, need, and outcome.
@@ -55,10 +59,15 @@ Select **RPI-Plan** and enter this prompt:
 
 ```text
 "Review the production artifact set under `.copilot-tracking/research/`,
-`.copilot-tracking/prd-sessions/`, `.copilot-tracking/dt/`,
+`.copilot-tracking/brd-sessions/`, `.copilot-tracking/prd-sessions/`,
+`.copilot-tracking/dt/`,
 `.copilot-tracking/plans/`, `.copilot-tracking/architecture/`,
 `.copilot-tracking/details/`, and
-`.copilot-tracking/github-issues/` as one solution pack. Build a traceability
+`.copilot-tracking/github-issues/` as one solution pack. For a multi-team
+workshop, also review `.copilot-tracking/teams/`,
+`.copilot-tracking/contracts/`, `.copilot-tracking/outcomes/`, and
+`.copilot-tracking/security/`. Include available decisions from
+`docs/planning/adrs/`. Build a traceability
 matrix from context facts and decisions to requirements, experience needs,
 architecture components, backlog items, tests, and publication gates. Save
 the matrix under `.copilot-tracking/details/`. Report missing links,
@@ -96,8 +105,10 @@ artifact during solution review.
 
 ### Engineer: Review the architecture
 
-1. Open the architecture notes and diagram under
-   `.copilot-tracking/architecture/` in Markdown Preview.
+1. Open the architecture notes and diagram in Markdown Preview: use
+   `.copilot-tracking/details/` for the single-team format, or
+   `.copilot-tracking/architecture/` for multi-team program architecture and
+   `.copilot-tracking/teams/<product-domain>/` for team-specific architecture.
 2. Follow the primary user request from Microsoft 365 Copilot to the Azure API, retrieval layer, model, and response path.
 3. Follow the content ingestion and update path separately.
 4. Identify where authorization is enforced.

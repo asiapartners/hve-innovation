@@ -101,7 +101,7 @@ workshop.
 
 ### Expected artifact tree
 
-Treat `/` as the project root and store all workshop outputs under
+Treat `/` as the project root and store workshop tracking artifacts under
 `.copilot-tracking/`. Create supporting files in the closest matching folder
 using their native file formats.
 
@@ -223,7 +223,7 @@ mark unknowns for follow-up, and avoid unsupported claims. For each unknown,
 ask a human for clarification or research options on the web.
 
 Save the output under
-[./copilot-tracking/research/workshop-input/leancanvas.md] and mark it for human review.
+`.copilot-tracking/research/workshop-input/leancanvas.md` and mark it for human review.
 ```
 
 #### Business Owner — PRD Builder
@@ -399,17 +399,19 @@ options for the discussion, not work that every participant must complete.
   hypothesis]. Define the dataset, synthetic-data needs, baseline, metrics,
   method, assumptions, limitations, risks, analysis steps, and decision
   threshold. Do not invent unavailable production data. Save the report,
-  notebook, synthetic dataset, generation code, and model card under
-  `teams/shared-capabilities/data-ai/`, using
-  `teams/shared-capabilities/data-ai/experiment-report.md` for the
-  report.
+  report and model card under `teams/shared-capabilities/data-ai/`, using
+  `teams/shared-capabilities/data-ai/experiment-report.md` for the report.
+  Put runnable notebooks, generation code, and test datasets in approved
+  repository locations outside `.copilot-tracking/`.
 * **AI Engineer:** Design the AI implementation for [use case]. Compare model
   and retrieval options, then document the selected design, grounding sources,
   prompt structure, tool use, data flow, latency, cost, safety controls,
   deployment, and fallback behavior. Save the design as
   `teams/shared-capabilities/data-ai/ai-implementation-design.md`; keep model
-  configuration, prompt specifications, and deployment assets under
-  `teams/shared-capabilities/data-ai/`.
+  design notes and prompt specifications under
+  `teams/shared-capabilities/data-ai/`. Put executable configuration and
+  deployment assets in approved repository locations outside
+  `.copilot-tracking/`.
 * **AI Evaluation Engineer:** Create an evaluation plan for [AI capability].
   Include task-success metrics, quality criteria, groundedness, safety, fairness,
   latency, cost, test and adversarial cases, release thresholds, regression
@@ -461,8 +463,9 @@ contracts with their owners; reference them rather than duplicating schemas.
   rollback, and support ownership. Do not invent endpoints or credentials.
   Save the plan as
   `teams/shared-capabilities/enterprise-integrations/connector-implementation-plan.md`;
-  keep connector code, mapping specifications, tests, and runbooks in that
-  capability folder, following repository conventions.
+  keep mapping specifications and runbooks in that capability folder. Put
+  runnable connector code, tests, and fixtures in their approved repository
+  locations outside `.copilot-tracking/`.
 * **Event / Messaging Engineer:** Design messaging for [confirmed cross-team
   interaction]. Identify producers, consumers, event meaning, schema owners,
   delivery guarantees, ordering, duplicate handling, retention, replay,
@@ -479,7 +482,9 @@ contracts with their owners; reference them rather than duplicating schemas.
   evidence needed from each producing and consuming team. Do not use production
   data or contact live systems without authorization. Save the plan as
   `teams/shared-capabilities/enterprise-integrations/integration-test-plan.md`;
-  keep contract tests, fixtures, and acceptance evidence in that capability folder.
+  keep acceptance evidence in that capability folder. Put runnable contract
+  tests and fixtures in their approved repository locations outside
+  `.copilot-tracking/`.
 
 ### Cloud Engineering & Operations Team
 
@@ -506,9 +511,8 @@ contracts with their owners; reference them rather than duplicating schemas.
   storage, regional deployment, resilience, backup, policy, secrets, monitoring,
   capacity, infrastructure as code, and operational ownership. Save the design
   as `teams/shared-capabilities/cloud-operations/cloud-foundation-design.md`;
-  keep IaC and related deployment assets under
-  `teams/shared-capabilities/cloud-operations/`, following repository
-  conventions.
+  put runnable infrastructure code and deployment assets in their approved
+  repository locations outside `.copilot-tracking/`.
 * **SRE / AIOps Engineer:** Create the production-reliability plan for [service].
   Define SLIs, SLOs, error budgets, telemetry, alerts, dashboards, failure
   modes, automated remediation, incident roles, runbooks, recovery objectives,

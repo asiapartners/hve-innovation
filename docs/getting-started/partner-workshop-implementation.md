@@ -36,9 +36,9 @@ original evidence.
 To implement in a target project, install the HVE Core VS Code extension in
 that repository. It provides HVE agents, including RPI Agent and the `/rpi`,
 `/rpi-research`, `/rpi-plan`, `/rpi-implement`, and `/rpi-review` commands.
-Copy `.copilot-tracking/` into the target repository to preserve context, and
-copy this repository's `.github/` files for Microsoft Partner-specific agents
-and skills.
+Copy the reviewed, approved artifacts needed from `.copilot-tracking/` into
+the target repository to preserve context, and copy this repository's
+`.github/` files for Microsoft Partner-specific agents and skills.
 
 Follow [Installing HVE Core](install.md) to choose one of these options:
 
@@ -79,14 +79,17 @@ Use this path when the workshop output will become a new application or service.
    `Blocked` or `Not ready` status.
 6. If the plan is conceptual, run `/rpi-plan` once to adapt it to the new
    repository. Do not repeat product discovery.
-7. Create a UX prototype as the first step toward user validation.
+7. If a UX prototype is needed, create one as a follow-up step toward user
+   validation.
 
    ```text
    /rpi-implement
 
-   Create a UX prototype under .copilot-tracking/ux-test/ as the first step
-   toward the MVP. Use synthetic data and mock responses to validate the user
-   flow. Do not finalize undecided technology or policy choices.
+   Create a UX prototype in an approved repository location outside
+   .copilot-tracking/ as the first step toward the MVP. Record prototype design
+   notes and review evidence under .copilot-tracking/ux-artifacts/. Use
+   synthetic data and mock responses to validate the user flow. Do not finalize
+   undecided technology or policy choices.
 
    Base the UX draft on the use case, user flow, and acceptance criteria
    recorded in the approved workshop context.
@@ -310,4 +313,4 @@ achieve the following outcomes:
 Workshop artifacts provide the initial evidence trail. The implementation
 repository and Partner Center support ongoing engineering and commercialization.
 
-### Congratulations on your Solution Launch
+### Congratulations on your Solution Launch!

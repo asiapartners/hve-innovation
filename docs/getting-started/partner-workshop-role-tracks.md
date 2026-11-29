@@ -3,7 +3,7 @@ title: Partner Workshop Role Guide
 description: Structured role-based guide for the HVE partner workshop
 sidebar_position: 9
 author: Microsoft
-ms.date: 2026-11-27
+ms.date: 2026-11-29
 ms.topic: tutorial
 keywords:
   - Project Manager
@@ -102,7 +102,10 @@ Capture the business truth before anyone designs or builds anything.
 
 ### Create Context
 1. For your selected use case, gather available evidence such as policy documents, SOPs, process diagrams, notes, document references, PDFs, screenshots, and images.
-1. For workshop case, keep synthetic or public source files in a manually managed `./copilot-tracking/research/workshop-input/` folder, organized by type such as `policies/`, `sops/`, and `process-diagrams/`. Keep original diagram files beside rendered images.
+1. For a workshop case, keep synthetic or public source files in a manually
+   managed `.copilot-tracking/research/workshop-input/` folder, organized by
+   type such as `policies/`, `sops/`, and `process-diagrams/`. Keep original
+   diagram files beside rendered images.
 1. For an actual production case, do not copy customer, regulated, confidential, or production evidence into the repository. Keep it in an approved system such as a governed SharePoint or OneDrive library, Azure Blob Storage or ADLS with controlled access, an approved document-management system, or a secure data room. Confirm classification, retention, and access permissions, then provide `/rpi-research` with a trusted readable path or controlled links.
 
 ### Marketplace Lean Canvas as Workshop Input
@@ -142,7 +145,8 @@ costs, success metrics, and unique advantage. Separate facts from assumptions,
 mark unknowns for follow-up, and avoid unsupported claims. 
 
 Save the output under 
-[./copilot-tracking/research/workshop-input/leancanvas.md] and mark it for human review.
+`.copilot-tracking/research/workshop-input/leancanvas.md` and mark it for
+human review.
 ```
 #### Output checklist
 
@@ -221,8 +225,8 @@ Select **RPI Agent** when you need to research business facts against your produ
    policy requirements, metrics, or implementation commitments. Include
    testable acceptance criteria where they clarify the business outcome.
    
-   Save the BRD draft and session state under [./copilot-tracking/brd-sessions]  and
-   mark the draft for human review.
+   Save the BRD draft and session state under `.copilot-tracking/brd-sessions/`
+   and mark the draft for human review.
    ```
 
    Select  **PRD Builder** when the team needs product behavior, user needs, functional requirements, non-functional requirements, and acceptance criteria:
@@ -244,8 +248,8 @@ Select **RPI Agent** when you need to research business facts against your produ
    decisions, and open questions. Do not invent customer data, policy
    requirements, or unsupported technical details. 
    
-   Save the PRD draft and session state under [./copilot-tracking/prd-sessions]  and
-   mark the draft for human review.
+   Save the PRD draft and session state under `.copilot-tracking/prd-sessions/`
+   and mark the draft for human review.
    ```
 
    For production evidence, provide the approved source path or controlled link as context. Do not paste or copy sensitive source content into the repository unless the approved environment permits it.
