@@ -22,8 +22,8 @@ estimated_reading_time: 16
 |------|-----------------------------------------------------------------------------------------------|--------|
 | 1    | [Workshop Overview](partner-workshop.md)                                                      | 30 min |
 | 2    | [Set up Codespaces or local VS Code](partner-workshop-setup.md)                               | 30 min |
-| 3A   | [Single Team: Plan, Envision, Design](partner-workshop-role-tracks)                           | 90 min |
-| 3B   | [Multi-Team for Large Projects](partner-workshop-multi-team)                                  | 120 min |
+| 3A   | [Single Team: Plan, Envision, Design](partner-workshop-role-tracks.md)                           | 90 min |
+| 3B   | [Multi-Team for Large Projects](partner-workshop-multi-team.md)                                  | 120 min |
 | 4    | [Validation & Solution](partner-workshop-solution.md)                                         | 30 min |
 | 5    | [**Microsoft Marketplace and Copilot Agent Store readiness**](partner-workshop-publishing.md) | 60 min |
 | 6    | [Handoff to Implementation & Commercialization](partner-workshop-implementation.md)           | 30 min |

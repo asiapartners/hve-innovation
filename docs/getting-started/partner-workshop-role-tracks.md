@@ -21,8 +21,8 @@ estimated_reading_time: 10
 |------|-------------------------------------------------------------------------------------------|--------|
 | 1    | [Workshop Overview](partner-workshop.md)                                                  | 30 min |
 | 2    | [Set up Codespaces or local VS Code](partner-workshop-setup.md)                           | 30 min |
-| 3A   | [**Single Team: Plan, Envision, Design**](partner-workshop-role-tracks)                       | 90 min |
-| 3B   | [Multi-Team for Large Projects](partner-workshop-multi-team)                              | 120 min |
+| 3A   | [**Single Team: Plan, Envision, Design**](partner-workshop-role-tracks.md)                       | 90 min |
+| 3B   | [Multi-Team for Large Projects](partner-workshop-multi-team.md)                              | 120 min |
 | 4    | [Validation & Solution](partner-workshop-solution.md)                                     | 30 min |
 | 5    | [Microsoft Marketplace and Copilot Agent Store readiness](partner-workshop-publishing.md) | 60 min |
 | 6    | [Handoff to Implementation & Commercialization](partner-workshop-implementation.md)       | 30 min |
@@ -64,7 +64,7 @@ This sequence helps each role build on the previous one without waiting for perf
 Use the role tracks below as the default path for one cross-functional product
 team working toward one business outcome.
 
-### [Explore the Multi-Team Roles Path](partner-workshop-multi-team)
+### [Explore the Multi-Team Roles Path](partner-workshop-multi-team.md)
 
 For a program with multiple business outcomes, this path reuses the role
 exercises and adds team boundaries, shared contracts, and integration.
