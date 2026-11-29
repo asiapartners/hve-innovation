@@ -2,7 +2,7 @@
 title: Implement and review workshop outcomes
 description: Move completed workshop artifacts into a working repository, implement the first approved slice, and review the result with HVE Core
 author: Microsoft
-ms.date: 2026-11-17
+ms.date: 2026-11-29
 ms.topic: tutorial
 keywords:
   - workshop
@@ -21,14 +21,15 @@ original evidence.
 
 ## Workshop Agenda
 
-| Step | Activity | Time |
-|------|----------|------|
-| 1 | [Workshop overview](partner-workshop.md) | 30 min |
-| 2 | [Codespaces or VS Code setup](partner-workshop-setup.md) | 30 min |
-| 3 | [Workshop role tracks](partner-workshop-role-tracks.md) | 90 min |
-| 4 | [Solution validation](partner-workshop-solution.md) | 30 min |
-| 5 | [Publishing readiness](partner-workshop-publishing.md) | 60 min |
-| 6 | [Implementation handoff](partner-workshop-implementation.md) | 30 min |
+| Step | Activity                                                                                      | Time   |
+|------|-----------------------------------------------------------------------------------------------|--------|
+| 1    | [Workshop Overview](partner-workshop.md)                                                      | 30 min |
+| 2    | [Set up Codespaces or local VS Code](partner-workshop-setup.md)                               | 30 min |
+| 3A   | [Single Team: Plan, Envision, Design](partner-workshop-role-tracks)                           | 90 min |
+| 3B   | [Multi-Team for Large Projects](partner-workshop-multi-team)                                  | 120 min |
+| 4    | [Validation & Solution](partner-workshop-solution.md)                                         | 30 min |
+| 5    | [Microsoft Marketplace and Copilot Agent Store readiness](partner-workshop-publishing.md)     | 60 min |
+| 6    | [**Handoff to Implementation & Commercialization**](partner-workshop-implementation.md)       | 30 min |
 
 ## From Workshop to Solution Implementation
 
@@ -67,26 +68,11 @@ Use this path when the workshop output will become a new application or service.
 2. Copy the Hypervelocity Innovation GitHub agents and skills from `.github/`
    to your repository.
 3. Install or enable HVE Core (see [Installing HVE Core](install.md)).
-4. Review, update, and approve the workshop outputs:
-
-   * Copy only the reviewed artifacts into the new repository under a matching
-     `.copilot-tracking/` folder (preserve the same relative subpaths):
-     * `.copilot-tracking/research/{{YYYY-MM-DD}}/*-research.md`
-     * `.copilot-tracking/brd-sessions/*.md`
-     * `.copilot-tracking/prd-sessions/*.md` and `*.state.json`
-     * `.copilot-tracking/dt/*`
-     * `.copilot-tracking/ux-artifacts/*`
-     * `.copilot-tracking/plans/{{YYYY-MM-DD}}/*-plan.md`
-     * `.copilot-tracking/github-issues/prds/**/issues-plan.md` and `handoff.md`
-     * `.copilot-tracking/details/{{YYYY-MM-DD}}/*-implementation-plan.md`
-       (Marketplace and Agent Store readiness, if applicable)
-     * `.copilot-tracking/details/{{YYYY-MM-DD}}/solution-monetization-plan.md`
-       (the shared commercial record, including pending decisions and
-       approval status, if applicable)
-
-   * Do not copy `.copilot-tracking/sandbox/`,
-     `.copilot-tracking/challenges/`, or unreviewed working files. Only
-     reviewed, approved artifacts belong in the handoff.
+4. Review, update, and approve the workshop outputs under .copilot-tracking/
+   
+   * Copy only reviewed, approved artifacts needed for implementation from the
+     relevant folders in the structure above. Preserve each artifact's relative
+     path under `.copilot-tracking/`;
 
 5. Confirm research and plan readiness before implementation. Resolve gaps
    before continuing. Do not start `/rpi-implement` while the plan or PRD has a
@@ -158,24 +144,9 @@ Use this path when the workshop adds a capability to an existing product.
 3. Install or enable HVE Core (see [Installing HVE Core](install.md)).
 4. Review, update, and approve the workshop outputs:
 
-   * Copy only the reviewed artifacts into the new repository under a matching
-     `.copilot-tracking/` folder (preserve the same relative subpaths):
-     * `.copilot-tracking/research/{{YYYY-MM-DD}}/*-research.md`
-     * `.copilot-tracking/brd-sessions/*.md`
-     * `.copilot-tracking/prd-sessions/*.md` and `*.state.json`
-     * `.copilot-tracking/dt/*`
-     * `.copilot-tracking/ux-artifacts/*`
-     * `.copilot-tracking/plans/{{YYYY-MM-DD}}/*-plan.md`
-     * `.copilot-tracking/github-issues/prds/**/issues-plan.md` and `handoff.md`
-     * `.copilot-tracking/details/{{YYYY-MM-DD}}/*-implementation-plan.md`
-       (Marketplace and Agent Store readiness, if applicable)
-     * `.copilot-tracking/details/{{YYYY-MM-DD}}/solution-monetization-plan.md`
-       (the shared commercial record, including pending decisions and
-       approval status, if applicable)
-
-   * Do not copy `.copilot-tracking/sandbox/`,
-     `.copilot-tracking/challenges/`, or unreviewed working files. Only
-     reviewed, approved artifacts belong in the handoff.
+   * Copy only reviewed, approved artifacts needed for implementation from the
+     relevant folders in the structure above. Preserve each artifact's relative
+     path under `.copilot-tracking/`;
 
 5. Compare the plan with the current repository:
    * reuse existing modules and patterns

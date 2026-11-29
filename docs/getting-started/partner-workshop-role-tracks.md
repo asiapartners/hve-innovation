@@ -3,7 +3,7 @@ title: Partner Workshop Role Guide
 description: Structured role-based guide for the HVE partner workshop
 sidebar_position: 9
 author: Microsoft
-ms.date: 2026-11-18
+ms.date: 2026-11-27
 ms.topic: tutorial
 keywords:
   - Project Manager
@@ -17,14 +17,15 @@ estimated_reading_time: 10
 
 ## Workshop Agenda
 
-| Step | Activity                                                                                        | Time   |
-|------|-------------------------------------------------------------------------------------------------|--------|
-| 1    | [Workshop Overview](partner-workshop.md)                                                        | 30 min |
-| 2    | [Set up Codespaces or local VS Code](partner-workshop-setup.md)                                 | 30 min |
-| 3    | [**Plan, Envision, Experience, Architecture Design, Backlog**](partner-workshop-role-tracks.md) | 90 min |
-| 4    | [Validation & Solution](partner-workshop-solution.md)                                           | 30 min |
-| 5    | [Microsoft Marketplace and Copilot Agent Store readiness](partner-workshop-publishing.md)       | 60 min |
-| 6    | [Handoff to Implementation & Commercialization](partner-workshop-implementation.md)             | 30 min |
+| Step | Activity                                                                                  | Time   |
+|------|-------------------------------------------------------------------------------------------|--------|
+| 1    | [Workshop Overview](partner-workshop.md)                                                  | 30 min |
+| 2    | [Set up Codespaces or local VS Code](partner-workshop-setup.md)                           | 30 min |
+| 3A   | [**Single Team: Plan, Envision, Design**](partner-workshop-role-tracks)                       | 90 min |
+| 3B   | [Multi-Team for Large Projects](partner-workshop-multi-team)                              | 120 min |
+| 4    | [Validation & Solution](partner-workshop-solution.md)                                     | 30 min |
+| 5    | [Microsoft Marketplace and Copilot Agent Store readiness](partner-workshop-publishing.md) | 60 min |
+| 6    | [Handoff to Implementation & Commercialization](partner-workshop-implementation.md)       | 30 min |
 
 Use this guide during the role-exercise portion of the workshop. Participants should work from the same scenario, capture assumptions, and leave with a handoff that the next role can use.
 
@@ -57,6 +58,16 @@ This sequence helps each role build on the previous one without waiting for perf
 | Subject Matter Expert | Capture business facts, rules, constraints, and evidence          | Context pack                           |
 | Design                | Express the user experience, pain points, and success criteria    | Experience draft                       |
 | Technical             | Frame the solution, architecture, and deployment considerations   | Architecture and publication notes     |
+
+## Choose One or Multi-team path
+
+Use the role tracks below as the default path for one cross-functional product
+team working toward one business outcome.
+
+### [Explore the Multi-Team Roles Path](partner-workshop-multi-team)
+
+For a program with multiple business outcomes, this path reuses the role
+exercises and adds team boundaries, shared contracts, and integration.
 
 ## HVE Agent Guide
 

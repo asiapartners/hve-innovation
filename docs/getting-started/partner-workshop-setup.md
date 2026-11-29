@@ -3,7 +3,7 @@ title: Partner Workshop Setup
 description: Shared Codespaces and local VS Code setup instructions for the HVE partner workshop
 sidebar_position: 8
 author: Microsoft
-ms.date: 2026-11-15
+ms.date: 2026-11-27
 ms.topic: tutorial
 keywords:
   - GitHub Codespaces
@@ -16,14 +16,15 @@ estimated_reading_time: 8
 
 ## Workshop Agenda
 
-| Step | Activity                                                                                    | Time   |
-|------|---------------------------------------------------------------------------------------------|--------|
-| 1    | [Workshop Overview](partner-workshop.md)                                                    | 30 min |
-| 2    | [**Set up Codespaces or local VS Code**](partner-workshop-setup.md)                         | 30 min |
-| 3    | [Plan, Envision, Experience, Architecture Design, Backlog](partner-workshop-role-tracks.md) | 90 min |
-| 4    | [Validation & Solution](partner-workshop-solution.md)                                       | 30 min |
-| 5    | [Microsoft Marketplace and Copilot Agent Store readiness](partner-workshop-publishing.md)   | 60 min |
-| 6    | [Handoff to Implementation & Commercialization](partner-workshop-implementation.md)         | 30 min |
+| Step | Activity                                                                                  | Time   |
+|------|-------------------------------------------------------------------------------------------|--------|
+| 1    | [Workshop Overview](partner-workshop.md)                                                  | 30 min |
+| 2    | [**Set up Codespaces or local VS Code**](partner-workshop-setup.md)                       | 30 min |
+| 3A   | [Single Team: Plan, Envision, Design](partner-workshop-role-tracks)                       | 90 min |
+| 3B   | [Multi-Team for Large Projects](partner-workshop-multi-team)                              | 120 min |
+| 4    | [Validation & Solution](partner-workshop-solution.md)                                     | 30 min |
+| 5    | [Microsoft Marketplace and Copilot Agent Store readiness](partner-workshop-publishing.md) | 60 min |
+| 6    | [Handoff to Implementation & Commercialization](partner-workshop-implementation.md)       | 30 min |
 
 > [!NOTE]
 > These instructions use **Visual Studio Code**. The HVE Core extension is a VS Code extension. The full Visual Studio IDE is not the workshop host. Visual Studio users can keep the IDE installed and use VS Code or GitHub Codespaces for the workshop activities.
@@ -154,7 +155,7 @@ sensitive evidence into the repository.
 Before any later agent acts, provide the session-context artifact path or ask the agent to find the latest session context and confirm it if ambiguous. Ask it to read the topic, evidence location, and production output roots from that artifact. Do not repeat or redefine the topic in downstream prompts.
 
 > [!TIP]
-> Agents create workflow artifacts under `.copilot-tracking/` and `docs/planning/adrs/`. Keep generated content marked as draft until a responsible human reviews it, and commit only reviewed workshop outputs to the team branch.
+> Agents create workflow artifacts under `.copilot-tracking/`. Keep generated content marked as draft until a responsible human reviews it, and commit only reviewed workshop outputs to the team branch.
 
 ## Learn The Interaction Pattern
 

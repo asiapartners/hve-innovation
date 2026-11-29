@@ -3,7 +3,7 @@ title: Partner Workshop solution
 description: Integrate role outputs into a shared solution pack, backlog, architecture view, and publication-readiness plan
 sidebar_position: 10
 author: Microsoft
-ms.date: 2026-10-25
+ms.date: 2026-11-29
 ms.topic: tutorial
 keywords:
   - workshop solution
@@ -16,14 +16,15 @@ estimated_reading_time: 8
 
 ## Workshop Agenda
 
-| Step | Activity                                                                                    | Time   |
-|------|---------------------------------------------------------------------------------------------|--------|
-| 1    | [Workshop Overview](partner-workshop.md)                                                    | 30 min |
-| 2    | [Set up Codespaces or local VS Code](partner-workshop-setup.md)                             | 30 min |
-| 3    | [Plan, Envision, Experience, Architecture Design, Backlog](partner-workshop-role-tracks.md) | 90 min |
-| 4    | [**Validation & Solution**](partner-workshop-solution.md)                                   | 30 min |
-| 5    | [Microsoft Marketplace and Copilot Agent Store readiness](partner-workshop-publishing.md)   | 60 min |
-| 6    | [Handoff to Implementation & Commercialization](partner-workshop-implementation.md)         | 30 min |
+| Step | Activity                                                                                  | Time   |
+|------|-------------------------------------------------------------------------------------------|--------|
+| 1    | [Workshop Overview](partner-workshop.md)                                                  | 30 min |
+| 2    | [Set up Codespaces or local VS Code](partner-workshop-setup.md)                           | 30 min |
+| 3A   | [Single Team: Plan, Envision, Design](partner-workshop-role-tracks)                       | 90 min |
+| 3B   | [Multi-Team for Large Projects](partner-workshop-multi-team)                              | 120 min |
+| 4    | [**Validation & Solution**](partner-workshop-solution.md)                                 | 30 min |
+| 5    | [Microsoft Marketplace and Copilot Agent Store readiness](partner-workshop-publishing.md) | 60 min |
+| 6    | [Handoff to Implementation & Commercialization](partner-workshop-implementation.md)       | 30 min |
 
 Use this guide during the solution portion of the workshop. Participants should bring their role outputs together, check for gaps and traceability, and leave with a reviewed handoff that can be refined after the session.
 
@@ -34,7 +35,11 @@ Create one shared solution draft that connects business context, requirements, e
 ## Suggested solution flow
 
 1. Ask each role to summarize its artifact in two minutes.
-2. Open the production artifacts under `.copilot-tracking/research/`, `.copilot-tracking/prd-sessions/`, `.copilot-tracking/dt/`, `.copilot-tracking/plans/`, `.copilot-tracking/details/`, and `.copilot-tracking/github-issues/`.
+2. Open the production artifacts under:
+   `.copilot-tracking/research/`, `.copilot-tracking/prd-sessions/`,
+   `.copilot-tracking/dt/`, `.copilot-tracking/plans/`,
+   `.copilot-tracking/architecture/`, `.copilot-tracking/details/`, and
+   `.copilot-tracking/github-issues/`.
 3. Compare terminology across the files and resolve contradictions.
 4. Use the SME context pack as the source of truth for domain terms and business rules.
 5. Confirm that each user story identifies a user, need, and outcome.
@@ -51,7 +56,8 @@ Select **RPI-Plan** and enter this prompt:
 ```text
 "Review the production artifact set under `.copilot-tracking/research/`,
 `.copilot-tracking/prd-sessions/`, `.copilot-tracking/dt/`,
-`.copilot-tracking/plans/`, `.copilot-tracking/details/`, and
+`.copilot-tracking/plans/`, `.copilot-tracking/architecture/`,
+`.copilot-tracking/details/`, and
 `.copilot-tracking/github-issues/` as one solution pack. Build a traceability
 matrix from context facts and decisions to requirements, experience needs,
 architecture components, backlog items, tests, and publication gates. Save
@@ -90,7 +96,8 @@ artifact during solution review.
 
 ### Engineer: Review the architecture
 
-1. Open the architecture notes and diagram under `.copilot-tracking/details/` in Markdown Preview.
+1. Open the architecture notes and diagram under
+   `.copilot-tracking/architecture/` in Markdown Preview.
 2. Follow the primary user request from Microsoft 365 Copilot to the Azure API, retrieval layer, model, and response path.
 3. Follow the content ingestion and update path separately.
 4. Identify where authorization is enforced.
